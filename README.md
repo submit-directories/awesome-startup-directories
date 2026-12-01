@@ -267,6 +267,7 @@ Platform-specific listings that bring built-in distribution.
 | [Gumroad Discover](https://gumroad.com/discover) | Discover digital products from independent creators. | | |
 | [Made in Webflow](https://webflow.com/made-in-webflow) | Showcase of sites built with Webflow. | | Webflow sites only. |
 | [No Code Founders](https://www.nocodefounders.com) | No-code tools and deals directory. | Paid | $500 lifetime listing (Oct 2026). DR 51, nofollow (per SubmitSaaS, Oct 2026); SubmitSaaS lists pricing as Free — conflicts with the site's own page. |
+| [TopMac](https://topmac.app) | Hand-curated directory of macOS apps; Mac app makers can submit their app. | Freemium | Mac apps only; free listing after hand review; paid featured spots optional (site states $99/week homepage, $49/week category, Dec 2026). |
 
 ## Design & Landing Page Galleries
 
