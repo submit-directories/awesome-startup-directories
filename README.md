@@ -211,6 +211,7 @@ If you're building with AI, these directories have huge search traffic.
 | [Add AI Directory](https://www.addaidirectory.com) | A curated directory of AI agents organized by category, with editorial reviews and free submissions. | Free | | 
 | [AIWget](https://aiwget.com) | Curated B2B AI software directory with hands-on API/MCP benchmarks and free DR checker. | Paid | $19.90 one-time permanent Standard Listing ($79 Featured Spotlight); permanent dofollow backlink. DR 32 (Nov 2026). |
 | [Noetio AI Marketing Tools](https://noetio.com/ai-marketing-tools) | Directory of AI marketing tools in 31 categories, with prices and free plans from vendor sites. | Free | Free submission, no account needed; award badge is optional and no backlink is required. |
+| [Stepthrough](https://ynteractive.com/for-makers) | Free AI tools directory (2,300+ tools for work) with a free hands-on lesson for listed tools. | Free | No account needed; site asks for an optional link to the lesson. |
 
 
 ## Communities & Forums
