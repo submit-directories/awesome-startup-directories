@@ -104,6 +104,7 @@ Daily/weekly launch boards where products compete for upvotes and homepage expos
 | [IndieStore](https://indiestore.co) | Indie product directory with weekly launches. | Free* | DR 30, nofollow (per SubmitSaaS, Oct 2026). |
 | [FastLaunch](https://fastlaunch.io) | Daily product launch platform with scheduled launches and community rankings. | Freemium | Free scheduled launches; paid priority scheduling. Site states free dofollow links are limited to the daily top three. |
 | [LaunchitX](https://launchitx.com) | Platform for makers and indie hackers to launch and discover products. | Freemium | Free launch; Premium $9.9 / Premium Plus $29.9 one-time. Pricing page does not state whether links are dofollow. |
+| [FinderLaunch](https://finderlaunch.com) | Community launch platform with upvotes, comments and category pages. | Freemium | Free launch goes live 7+ days after submitting, no badge required; Premium $4.99 one-time to pick any day. Site states every product page has a dofollow link. |
 
 ## General Startup Directories
 
