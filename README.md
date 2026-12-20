@@ -162,6 +162,7 @@ B2B software marketplaces and review sites — great for buyer-intent traffic an
 | [DeepLaunch.io](https://deeplaunch.io) | Directory for discovering AI tools, SaaS products, and online resources. | Freemium | Free listing requires a reciprocal badge; paid plans offer priority or featured placement. |
 | [SuperLaunch List](https://superlaunchlist.com) | Curated directory for discovering and submitting AI tools and SaaS products. | Freemium | Free listings require a badge and review; paid plans offer instant publication without badge verification. |
 | [Findly.tools](https://findly.tools) | Directory of SaaS, AI and developer tools; site states 5,800+ listed. | Freemium | Free listing stays live while a small badge is on your site; a one-time $29 Premium listing removes the badge. |
+| [Findesse](https://findesse.com) | Free software directory ranked by all-time votes; makers or their AI agents list products. | Free | Account and confirmed email needed; badge optional; a product is listed once its page passes a rules check. |
 
 ## AI Tool Directories
 
