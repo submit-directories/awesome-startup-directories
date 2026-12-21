@@ -302,6 +302,7 @@ Startup databases and news outlets by region — pitch a story or add a company 
 | [V2EX](https://www.v2ex.com) | Chinese developer and maker community ("分享创造" board for projects). | Free | China |
 | [Juejin](https://juejin.cn) | Chinese developer community. | Free | China |
 | [Qiita](https://qiita.com) | Japanese developer knowledge-sharing community. | Free | Japan |
+| [ReMynd](https://remyndai.com) | Desktop app giving your computer local photographic memory for you and your AI agents; ReMynd Teams gives teams weekly reports on replaceable busywork and workflows. | Freemium | - |
 
 ## Web Directories & Search Engines
 
