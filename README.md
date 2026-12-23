@@ -302,6 +302,7 @@ Startup databases and news outlets by region — pitch a story or add a company 
 | [V2EX](https://www.v2ex.com) | Chinese developer and maker community ("分享创造" board for projects). | Free | China |
 | [Juejin](https://juejin.cn) | Chinese developer community. | Free | China |
 | [Qiita](https://qiita.com) | Japanese developer knowledge-sharing community. | Free | Japan |
+| [BlackMango](https://www.mangomarket.ai.kr) | Korean launch market and directory for indie apps, AI tools and everyday tools. | Freemium | Korea. Free listing; optional paid promotion. |
 
 ## Web Directories & Search Engines
 
