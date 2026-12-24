@@ -6,7 +6,7 @@
 
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
-[![Directories](https://img.shields.io/badge/directories-193-orange.svg)](#contents)
+[![Directories](https://img.shields.io/badge/directories-207-orange.svg)](#contents)
 [![Last verified](https://img.shields.io/badge/links%20verified-Oct%202026-blue.svg)](#how-this-list-is-maintained)
 
 </div>
@@ -61,7 +61,7 @@ Daily/weekly launch boards where products compete for upvotes and homepage expos
 | [TinyLaunch](https://www.tinylaunch.com) | Product launch platform for indie makers. | Freemium | Free standard launch; dofollow backlink when you embed their badge; premium $39/launch. DR 74, nofollow (per SubmitSaaS, Oct 2026); SubmitSaaS lists the link as nofollow — conflicts with the site's own claim. |
 | [DevHunt](https://devhunt.org) | Launch platform dedicated to developer tools. | Paid* | Dev tools only. DR 67, dofollow (per SubmitSaaS, Oct 2026). |
 | [Launching Next](https://www.launchingnext.com) | Long-running showcase of new startups. | Freemium | Free submission; optional $99 upgrade for 1-business-day review. DR 55, nofollow (per SubmitSaaS, Oct 2026). |
-| [Firsto](https://firsto.co) | Launch platform where "every launch gets seen". | Freemium | Free launches wait ~180 days; premium from $19.9 skips the queue. |
+| [Firsto](https://firsto.co) | Launch platform where "every launch gets seen". | Freemium | Free launches wait ~180 days; premium from $19.9 skips the queue. Use code **AWESOME** for 20% off paid launches.|
 | [Twelve Tools](https://twelve.tools) | Twelve new tools featured every day. | Freemium | Free listing requires a backlink; site states 1 dofollow link (free) or 3 (Pro, $36). DR 83, dofollow (per SubmitSaaS, Oct 2026). |
 | [Open Launch](https://open-launch.com) | Open-source Product Hunt alternative; launches at 8:00 UTC. | Freemium | Free slots stated as booked into 2027; premium $12/launch. DR 71, dofollow (per SubmitSaaS, Oct 2026); SubmitSaaS lists pricing as Paid — conflicts with the site's own page. |
 | [LaunchIgniter](https://launchigniter.com) | Weekly launches with winner badges. | Freemium | Free launch requires their badge; dofollow backlink for weekly top 3. DR 75, nofollow (per SubmitSaaS, Oct 2026); SubmitSaaS lists the link as nofollow — conflicts with the site's own claim. |
@@ -102,6 +102,8 @@ Daily/weekly launch boards where products compete for upvotes and homepage expos
 | [HUNT0](https://hunt0.com) | Community-ranked weekly launches. | Free* | DR 32, dofollow (per SubmitSaaS, Oct 2026). |
 | [Stellar Launch](https://www.stellarlaunch.org) | Startup launch and promotion platform. | Free* | DR 32, dofollow (per SubmitSaaS, Oct 2026). |
 | [IndieStore](https://indiestore.co) | Indie product directory with weekly launches. | Free* | DR 30, nofollow (per SubmitSaaS, Oct 2026). |
+| [FastLaunch](https://fastlaunch.io) | Daily product launch platform with scheduled launches and community rankings. | Freemium | Free scheduled launches; paid priority scheduling. Site states free dofollow links are limited to the daily top three. |
+| [LaunchitX](https://launchitx.com) | Platform for makers and indie hackers to launch and discover products. | Freemium | Free launch; Premium $9.9 / Premium Plus $29.9 one-time. Pricing page does not state whether links are dofollow. |
 
 ## General Startup Directories
 
@@ -126,7 +128,7 @@ Evergreen directories and databases where your startup gets a permanent profile.
 | [AppRater](https://apprater.net) | Human-reviewed app discovery for iOS, Android, desktop, and web. | Free* | DR 40, dofollow (per SubmitSaaS, Oct 2026). |
 | [Makerlist.io](https://makerlist.io) | Directory of new products, tools, and startups. | Free* | DR 32, dofollow (per SubmitSaaS, Oct 2026). |
 | [SitePatent](https://sitepatent.com) | Directory of startups, tools, and online products by category and tech stack. | Freemium | DR 52 (Ahrefs, Nov 2026). Free listing needs a homepage badge and waits 7+ days; paid plans are one-time from $19. |
-| [CodeTrendy](https://codetrendy.com) | Directory where builders list and discover startups, dev tools and online products. | Freemium | Free listing needs a homepage badge; paid plans are one-time from $19. |
+| [CodeTrendy](https://codetrendy.com) | Directory where builders list and discover startups, dev tools and online products. | Freemium | Free listing needs a homepage badge and waits 30+ days; paid plans are one-time from $21. |
 
 ## SaaS & Software Directories
 
@@ -158,6 +160,9 @@ B2B software marketplaces and review sites — great for buyer-intent traffic an
 | [Visalytica](https://www.visalytica.com) | Curated directory of SaaS and AI tools. | Free* | DR 33, dofollow (per SubmitSaaS, Oct 2026). |
 | [Resource.fyi](https://resource.fyi) | Curated tools and resources for developers, designers, and marketers. | Free* | DR 31, dofollow (per SubmitSaaS, Oct 2026). |
 | [MicroSaaS Directory](https://microsaas.directory) | Directory of independent micro-SaaS products. | Free* | DR 30, dofollow (per SubmitSaaS, Oct 2026). |
+| [DeepLaunch.io](https://deeplaunch.io) | Directory for discovering AI tools, SaaS products, and online resources. | Freemium | Free listing requires a reciprocal badge; paid plans offer priority or featured placement. |
+| [SuperLaunch List](https://superlaunchlist.com) | Curated directory for discovering and submitting AI tools and SaaS products. | Freemium | Free listings require a badge and review; paid plans offer instant publication without badge verification. |
+| [Findly.tools](https://findly.tools) | Directory of SaaS, AI and developer tools; site states 5,800+ listed. | Freemium | Free listing stays live while a small badge is on your site; a one-time $29 Premium listing removes the badge. |
 
 ## AI Tool Directories
 
@@ -201,6 +206,14 @@ If you're building with AI, these directories have huge search traffic.
 | [WhatTheAI](https://whattheai.tech) | AI tools directory. | Free* | DR 37, dofollow (per SubmitSaaS, Oct 2026). |
 | [Rank my AI](https://www.rankmyai.com) | Independent ranking of 75,000+ AI tools. | Free* | DR 36, nofollow (per SubmitSaaS, Oct 2026). |
 | [Dynamite AI](https://www.dynamite-ai.com) | AI tools directory. | Free* | DR 32, dofollow (per SubmitSaaS, Oct 2026). |
+| [AIDirs](https://aidirs.org) | Curated AI tools directory to discover, compare, and submit AI products. | Freemium | Free listing requires a backlink; Pro from £9.9 one-time skips it. |
+| [NovaTools](https://novatools.ai) | AI tool directory covering AI, creative and utility software by category. | Paid | DR 48 (per SubmitSaaS, Nov 2026), dofollow. Free submissions currently closed; paid listing $19.9 one-time, reviewed in 24-48 hours. |
+| [Public Prompts](https://www.publicprompts.art/) | Curated AI-tools directory with category and pricing filters. | Paid | US$19.99 once plus tax before editorial review; refunded if declined. Browsing is free. |
+| [Add AI Directory](https://www.addaidirectory.com) | A curated directory of AI agents organized by category, with editorial reviews and free submissions. | Free | | 
+| [AIWget](https://aiwget.com) | Curated B2B AI software directory with hands-on API/MCP benchmarks and free DR checker. | Paid | $19.90 one-time permanent Standard Listing ($79 Featured Spotlight); permanent dofollow backlink. DR 32 (Nov 2026). |
+| [Noetio AI Marketing Tools](https://noetio.com/ai-marketing-tools) | Directory of AI marketing tools in 31 categories, with prices and free plans from vendor sites. | Free | Free submission, no account needed; award badge is optional and no backlink is required. |
+| [TOOLPORT](https://toolportmarket.com/en/submit/) | Multilingual AI tools catalog available in 13 languages. | Freemium | Free listing ($0), no account or badge required; optional Fast Track $29 one-time. |
+
 
 ## Communities & Forums
 
@@ -238,6 +251,7 @@ Position your product as an alternative to well-known tools.
 | [selfh.st](https://selfh.st) | Self-hosted software directory and newsletter. | | Self-hostable apps. |
 | [Awesome](https://github.com/sindresorhus/awesome) | The index of awesome lists on GitHub. | Free | Find topic lists and open a PR to the relevant one. |
 | [GitHub Trending](https://github.com/trending) | Trending repositories on GitHub. | | Not a submission site — earned via stars. |
+| [Ditchly](https://ditchly.co) | Free and open-source alternatives to paid apps, with scores and switch guides. | Freemium | Makers can send a tool at https://ditchly.co/submit. Fast-track is paid review, not a better rank. |
 
 ## Marketplaces & App Stores
 
@@ -303,6 +317,7 @@ Classic web directories and independent search engines that accept site submissi
 | [Addon Biz](https://www.addonbiz.com) | General business listing directory. | Free* | DR 62, nofollow (per SubmitSaaS, Oct 2026). |
 | [Linkorado](https://linkorado.com) | Link exchange directory for finding link partners. | Free* | DR 52, dofollow (per SubmitSaaS, Oct 2026). |
 | [FreeListingUK](https://www.freelistinguk.com) | Free UK local business directory. | Free* | DR 41, nofollow (per SubmitSaaS, Oct 2026). |
+| [NavFolders](https://navfolders.com) | Curated web resource directory with product categories, tags, and collections. | Freemium | Free submission requires a reciprocal badge; paid Pro listings do not require a backlink. |
 
 ## Directory Lists & Submission Services
 
@@ -314,6 +329,7 @@ Meta-resources for when you want to go further — or delegate the grunt work.
 | [LaunchDirectories](https://launchdirectories.com) | Searchable list of 100+ startup directories with DR and link-type data; also offers done-for-you submissions. | Freemium | Browsing is free; submission packages from $99. |
 | [SubmitSaaS](https://submitsaas.com) | Public database of 900+ directories with DR, link type, and pricing; also a done-for-you submission service. | Freemium | Browsing the database is free; submission packages $60 (60+ directories), $100 (100+), $140 (140+), one-time; paid directories not included (Oct 2026). Source of the * data in this list. |
 | [DR Checker](https://drchecker.org) | Free Ahrefs Domain Rating checker (listed by SubmitSaaS). | Free* | DR 30, dofollow (per SubmitSaaS, Oct 2026). |
+| [Backlink Dirs](https://backlinkdirs.com) | Backlink resource directory of sites for building SEO backlinks. | Freemium | Free listing requires a backlink; Pro from £9.9 one-time skips it. |
 
 ## How this list is maintained
 
