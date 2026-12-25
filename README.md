@@ -128,6 +128,7 @@ Evergreen directories and databases where your startup gets a permanent profile.
 | [AppRater](https://apprater.net) | Human-reviewed app discovery for iOS, Android, desktop, and web. | Free* | DR 40, dofollow (per SubmitSaaS, Oct 2026). |
 | [Makerlist.io](https://makerlist.io) | Directory of new products, tools, and startups. | Free* | DR 32, dofollow (per SubmitSaaS, Oct 2026). |
 | [SitePatent](https://sitepatent.com) | Directory of startups, tools, and online products by category and tech stack. | Freemium | DR 52 (Ahrefs, Nov 2026). Free listing needs a homepage badge and waits 7+ days; paid plans are one-time from $19. |
+| [HardGamma](https://hardgamma.com) | Hand-picked guide to European startups, explained in plain English. | Freemium | [Submit page](https://hardgamma.com/launch/). European tech startups up to five years old with a working product. |
 
 ## SaaS & Software Directories
 
