@@ -251,6 +251,7 @@ Position your product as an alternative to well-known tools.
 | [Awesome](https://github.com/sindresorhus/awesome) | The index of awesome lists on GitHub. | Free | Find topic lists and open a PR to the relevant one. |
 | [GitHub Trending](https://github.com/trending) | Trending repositories on GitHub. | | Not a submission site — earned via stars. |
 | [Ditchly](https://ditchly.co) | Free and open-source alternatives to paid apps, with scores and switch guides. | Freemium | Makers can send a tool at https://ditchly.co/submit. Fast-track is paid review, not a better rank. |
+| [Goldmarked](https://goldmarked.com) | Software directory with alternatives and comparison pages. | Free | Submit at https://goldmarked.com/submit; sign-in by email code, and the page goes live after you upvote three other products. Site states the link is nofollow, dofollow while your site shows its badge. |
 
 ## Marketplaces & App Stores
 
