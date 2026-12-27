@@ -83,7 +83,7 @@ Daily/weekly launch boards where products compete for upvotes and homepage expos
 | [VibeCodingList](https://vibecodinglist.com) | Showcase and feedback for vibe-coded projects. | Free* | DR 54, dofollow (per SubmitSaaS, Oct 2026). |
 | [Viberank](https://viberank.dev) | Vote-based app launch board. | Free* | DR 53, dofollow (per SubmitSaaS, Oct 2026). |
 | [Startups Lab](https://startupslab.site) | Weekly Monday launch to a founder community. | Free* | DR 53, nofollow (per SubmitSaaS, Oct 2026). |
-| [RankInPublic](https://rankinpublic.xyz) | SaaS launches in weekly tournaments. | Free* | DR 52, nofollow (per SubmitSaaS, Oct 2026). |
+| [RankInPublic](https://rankinpublic.xyz/agents) | SaaS launches in weekly tournaments + keyless Agent API (`POST /api/agent/submit`, `/llms.txt`). | Free* | DR 55; free instant nofollow, free permanent dofollow via badge or social mention. |
 | [MakerHunt](https://makerhunt.io) | Weekly AI-focused launch platform for makers. | Free* | DR 48, nofollow (per SubmitSaaS, Oct 2026). |
 | [Sidehunt](https://sidehunt.io) | Weekly launch platform for side projects. | Free* | DR 46, nofollow (per SubmitSaaS, Oct 2026). |
 | [RankCert](https://rankcert.com) | Free weekly launch board plus SEO tools. | Free* | DR 45, nofollow (per SubmitSaaS, Oct 2026). |
