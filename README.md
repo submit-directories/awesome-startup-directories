@@ -71,7 +71,7 @@ Daily/weekly launch boards where products compete for upvotes and homepage expos
 | [Smol Launch](https://smollaunch.com) | Weekly product launches plus launch guides and free SEO tools. | Free* | DR 76, nofollow (per SubmitSaaS, Oct 2026). |
 | [Super Launch](https://www.superlaun.ch) | Launch platform for software products. | Conditional free* | DR 63, nofollow (per SubmitSaaS, Oct 2026). |
 | [StartupBase](https://startupbase.io) | Launch and discover new products every day. | Conditional free* | DR 75, nofollow (per SubmitSaaS, Oct 2026). |
-| [Launch Llama](https://launchllama.co) | Weekly newsletter featuring 5 new tools for founders every Tuesday. | Free | Newsletter-style feature, not a leaderboard. |
+| [Launch Llama](https://tools.launchllama.co) | Launch directory that sends the best launches each week to its newsletter network. | Freemium | Free listings are reviewed and queued; paid plans from $39 go live at once. Site states a 74,000+ subscriber newsletter network, plus X, LinkedIn, Threads, Instagram and Medium posts for Featured launches ($49/week), and dofollow links for free listings with a verified badge or 50 upvotes (Dec 2026). |
 | [HuntScreens](https://huntscreens.com) | Discovery site for new AI tools and products. | Freemium | Free queue (~30 days); $10 for 24h review. DR 34, nofollow (per SubmitSaaS, Oct 2026); SubmitSaaS lists pricing as Paid — conflicts with the site's own page. |
 | [PeerPush](https://peerpush.com) | Product discovery platform built for both people and AI search. | Free* | DR 78, dofollow (per SubmitSaaS, Oct 2026). |
 | [Product Watch](https://productwatch.io) | Community-driven daily feed of new tech products and startups. | Free* | DR 72, dofollow (per SubmitSaaS, Oct 2026). |
