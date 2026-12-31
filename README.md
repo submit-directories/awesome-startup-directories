@@ -138,6 +138,7 @@ B2B software marketplaces and review sites — great for buyer-intent traffic an
 | [SaaSHub](https://www.saashub.com) | Software alternatives and reviews, popular with indie makers. | Freemium | Free submission; optional promotion from $99/month. DR 80, nofollow (per SubmitSaaS, Oct 2026). |
 | [G2](https://www.g2.com) | Large B2B software review marketplace. | Free* | Vendor profile via [G2 for vendors](https://sell.g2.com). DR 91, dofollow (per SubmitSaaS, Oct 2026). |
 | [Capterra](https://www.capterra.com) | Software reviews and comparisons (Gartner Digital Markets). | | |
+| [Lister](https://www.lister.ai) | Top 10 rankings of software, AI tools and agencies. | Paid | Positions are one payment for 12 months. No account needed. |
 | [GetApp](https://www.getapp.com) | Business software discovery (Gartner Digital Markets). | | |
 | [Software Advice](https://www.softwareadvice.com) | Software recommendations and reviews (Gartner Digital Markets). | | |
 | [TrustRadius](https://www.trustradius.com) | B2B software reviews from verified users. | Free* | DR 85, nofollow (per SubmitSaaS, Oct 2026). |
